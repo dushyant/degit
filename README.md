@@ -18,6 +18,18 @@ _Requires Node 8 or above, because `async` and `await` are the cat's pyjamas_
 npm install -g degit
 ```
 
+### Using pnpm
+
+This repository is configured to use pnpm. We recommend activating `pnpm@10.30.3` via Corepack and installing dependencies with pnpm:
+
+```bash
+corepack enable
+corepack prepare pnpm@10.30.3 --activate
+pnpm install
+```
+
+This will generate `pnpm-lock.yaml` and ensure contributors and CI use the same pnpm version.
+
 ## Usage
 
 ### Basics
